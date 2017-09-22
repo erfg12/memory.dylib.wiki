@@ -6,9 +6,10 @@
 
 4) Open the new “Run Scripts” section. Under the “Shell” textbox, in the text area, insert:
 
-MYLIBNAME=memory.dylib
-install_name_tool -change /usr/local/lib/$MYLIBNAME @executable_path/../Resources/$MYLIBNAME  "$BUILT_PRODUCTS_DIR/$EXECUTABLE_PATH"
+    MYLIBNAME=memory.dylib
+    install_name_tool -change /usr/local/lib/$MYLIBNAME @executable_path/../Resources/$MYLIBNAME  
+    "$BUILT_PRODUCTS_DIR/$EXECUTABLE_PATH"
 
 5) In one of the header files (probably ViewController.h), import the memory.h file. The memory-dylib folder will need to be present outside of this folder.
 
-#import "../../../memory-dylib/memory/memory.h"
+    #import "../../../memory-dylib/memory/memory.h"
